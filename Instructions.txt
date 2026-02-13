@@ -1,0 +1,32 @@
+🚀 PORTFOLIO - QUICK SETUP GUIDE
+===========================================
+
+📦 STEP 1: SETUP
+- Extract the ZIP file and open the folder in VS Code
+- Run: npm install
+- Run: npm run dev
+- Open http://localhost:3000 in your browser
+
+🎯 STEP 2: CUSTOMIZE
+- Open: src/app/data/data.ts
+- Update ALL sections with your information:
+  ✅ Personal Information (name, title, description)
+  ✅ Contact Information (email, WhatsApp)
+  ✅ Social Links (LinkedIn, GitHub, resume)
+  ✅ Projects (replace with your actual projects)
+  ✅ Skills (add/remove as needed)
+  ✅ Education & Experience
+
+📸 STEP 3: ADD YOUR IMAGES
+- Place images in: public/img/
+- profilepic.webp (your profile picture)
+- project1.jpg, project2.jpg, etc. (project screenshots)
+- preview.png (homepage screenshot for social sharing)
+
+📧 STEP 4: SETUP CONTACT FORM
+- Go to: https://web3forms.com/
+- Get your free access key
+- Update: contactInfo.web3formsAccessKey in data.ts
+
+🚀 STEP 5: DEPLOY
+- Deploy to Vercel, Netlify, or your preferred platform
